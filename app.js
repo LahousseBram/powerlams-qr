@@ -289,7 +289,19 @@ async function handleEditSubmit(e) {
     }
 }
 
-// Print QR code
+// Sticker sizes in mm (same as scripts/build-stickers.js): the title band on top, the square QR field
+// (width × width) below it, with a white margin of `margin` mm around the QR code inside that field.
+const LARGE_STICKER = { width: 100, band: 30, margin: 7.5 };
+const SMALL_STICKER = { width: 50, band: 20, margin: 5 };
+const STICKER_FORMATS = {
+    stroomgroep: LARGE_STICKER,
+    verwarming: LARGE_STICKER,
+    lichtmast: LARGE_STICKER,
+    verdeelkast: SMALL_STICKER
+};
+const STICKER_TITLE = 'Keuringsbewijs';
+
+// Print QR code as a sticker: one page at the real sticker size
 function printQRCode(id) {
     const qr = qrCodes.find(q => q.id === id);
     if (!qr) return;
@@ -298,13 +310,14 @@ function printQRCode(id) {
     const printWindow = window.open('', '_blank', 'width=800,height=600');
 
     const qrUrl = `${window.location.origin}/qr.html?id=${qr.id}`;
-    const title = qr.title || 'Scan QR Code';
+    const { width, band, margin } = STICKER_FORMATS[qr.group] || LARGE_STICKER;
+    const height = band + width;
 
     printWindow.document.write(`
         <!DOCTYPE html>
         <html>
         <head>
-            <title>Print QR Code - ${qr.id}</title>
+            <title>${STICKER_TITLE} ${qr.id}</title>
             <style>
                 * {
                     margin: 0;
@@ -312,78 +325,82 @@ function printQRCode(id) {
                     box-sizing: border-box;
                 }
 
+                @page {
+                    size: ${width}mm ${height}mm;
+                    margin: 0;
+                }
+
                 body {
-                    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-                    display: flex;
-                    justify-content: center;
-                    align-items: center;
-                    min-height: 100vh;
                     background: white;
                 }
 
-                .print-container {
-                    text-align: center;
-                    padding: 40px;
-                    max-width: 400px;
+                .sticker {
+                    width: ${width}mm;
+                    height: ${height}mm;
+                    overflow: hidden;
+                    background: white;
                 }
 
                 .title {
-                    font-size: 32px;
+                    height: ${band}mm;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    font-family: Arial, Helvetica, sans-serif;
+                    font-size: ${width * 0.11}mm;
                     font-weight: 700;
-                    color: #111827;
-                    margin-bottom: 24px;
-                    word-wrap: break-word;
+                    color: #000;
+                    white-space: nowrap;
                 }
 
-                .qr-wrapper {
-                    background: white;
-                    padding: 20px;
-                    border-radius: 16px;
-                    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
-                    display: inline-block;
-                    margin-bottom: 24px;
+                .qr-field {
+                    width: ${width}mm;
+                    height: ${width}mm;
+                    padding: ${margin}mm;
                 }
 
-                #qrcode {
-                    display: inline-block;
+                #qrcode,
+                #qrcode canvas,
+                #qrcode img {
+                    display: block;
+                    width: 100%;
+                    height: 100%;
                 }
 
-                .qr-id {
-                    font-size: 14px;
-                    color: #6b7280;
-                    font-family: 'Monaco', 'Courier New', monospace;
-                    margin-top: 16px;
+                @media screen {
+                    body {
+                        background: #e5e7eb;
+                        padding: 20px;
+                    }
+
+                    .sticker {
+                        margin: 0 auto;
+                        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+                    }
                 }
 
                 @media print {
+                    html,
                     body {
-                        background: white;
-                    }
-
-                    .print-container {
-                        padding: 0;
-                    }
-
-                    .no-print {
-                        display: none;
+                        overflow: hidden;
                     }
                 }
             </style>
         </head>
         <body>
-            <div class="print-container">
-                <h1 class="title">${title}</h1>
-                <div class="qr-wrapper">
+            <div class="sticker">
+                <h1 class="title">${STICKER_TITLE}</h1>
+                <div class="qr-field">
                     <div id="qrcode"></div>
                 </div>
-                <p class="qr-id">${qr.id}</p>
             </div>
             <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
             <script>
+                // Rendered large and scaled down by CSS, so the code stays sharp at print resolution
                 new QRCode(document.getElementById("qrcode"), {
                     text: "${qrUrl}",
-                    width: 300,
-                    height: 300,
+                    width: 1600,
+                    height: 1600,
                     colorDark: "#000000",
                     colorLight: "#ffffff",
                     correctLevel: QRCode.CorrectLevel.H

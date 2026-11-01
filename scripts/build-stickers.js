@@ -13,13 +13,13 @@ const OUT = 'stickers';
 const MM = 72 / 25.4;
 const CAP_HEIGHT = 0.72; // of Arial/Helvetica, in em
 
-// Sticker sizes in mm: the text band "QR keuring" on top, the square QR field (width × width) below it.
+// Sticker sizes in mm: the text band "Keuringsbewijs" on top, the square QR field (width × width) below it.
 const LARGE = { width: 100, height: 130, band: 30 };
 const SMALL = { width: 50, height: 70, band: 20 };
 const GROUPS = [
     {
         group: 'stroomgroep', name: 'Stroomgroepen', layout: LARGE,
-        where: 'Elke stroomgroep heeft een eigen keuringsverslag. Onder "QR keuring" staat in kleine letters voor welke stroomgroep de sticker is: kleef hem op precies die stroomgroep.'
+        where: 'Elke stroomgroep heeft een eigen keuringsverslag. Onder "Keuringsbewijs" staat in kleine letters voor welke stroomgroep de sticker is: kleef hem op precies die stroomgroep.'
     },
     {
         group: 'verwarming', name: 'Verwarmingen', layout: LARGE,
@@ -82,11 +82,11 @@ function drawQR(doc, text, x, y, size) {
     doc.fill('black');
 }
 
-// "QR keuring" with the id (and on large stickers the device) in small print below it, then the QR code.
+// "Keuringsbewijs" with the id (and on large stickers the device) in small print below it, then the QR code.
 function drawSticker(doc, entry, layout, x = 0, y = 0, scale = 1) {
     const width = layout.width * MM * scale;
     const band = layout.band * MM * scale;
-    const title = 'QR keuring';
+    const title = 'Keuringsbewijs';
     const detail = layout === LARGE ? `${entry.title} · ${entry.id}` : entry.id;
     const titleSize = fitSize(doc, 'bold', title, width * 0.8, Infinity);
     const detailSize = fitSize(doc, 'regular', detail, width * 0.92, (layout === LARGE ? 9 : 6.5) * scale);
@@ -99,7 +99,7 @@ function drawSticker(doc, entry, layout, x = 0, y = 0, scale = 1) {
 
 async function writeStickers(sheet) {
     const { name, layout, codes, file } = sheet;
-    await writePdf(`${OUT}/${file}`, `QR keuring – ${name}`, { margin: 0 }, doc => {
+    await writePdf(`${OUT}/${file}`, `Keuringsbewijs – ${name}`, { margin: 0 }, doc => {
         for (const entry of codes) {
             doc.addPage({ size: [layout.width * MM, layout.height * MM], margin: 0 });
             drawSticker(doc, entry, layout);
@@ -117,11 +117,11 @@ async function writeIdList(sheets) {
 
     const sizes = workbook.addWorksheet('Stickers');
     sizes.columns = [{ width: 32 }, { width: 10 }, { width: 18 }, { width: 14 }, { width: 26 }, { width: 46 }];
-    sizes.addRow(['QR-keuringsstickers']).font = { bold: true, size: 14 };
-    sizes.addRow(['Witte sticker met zwarte tekst en zwarte QR code. Bovenaan staat de tekst "QR keuring", daaronder de QR code.']);
+    sizes.addRow(['Stickers Keuringsbewijs']).font = { bold: true, size: 14 };
+    sizes.addRow(['Witte sticker met zwarte tekst en zwarte QR code. Bovenaan staat de tekst "Keuringsbewijs", daaronder de QR code.']);
     sizes.addRow(['Elke pagina in een stickerbestand is 1 sticker op ware grootte. De ID-lijst staat op het tabblad "ID-lijst".']);
     sizes.addRow([]);
-    header(sizes.addRow(['Groep', 'Aantal', 'Sticker (H × B)', 'QR code', 'Tekst "QR keuring" (H × B)', 'Stickerbestand']));
+    header(sizes.addRow(['Groep', 'Aantal', 'Sticker (H × B)', 'QR code', 'Tekst "Keuringsbewijs" (H × B)', 'Stickerbestand']));
     for (const { name, layout, codes, file } of sheets) {
         sizes.addRow([name, codes.length, sizeLabel(layout.height, layout.width), sizeLabel(layout.width, layout.width),
             sizeLabel(layout.band, layout.width), file]);
@@ -155,8 +155,8 @@ async function writeIdList(sheets) {
         }
     }
 
-    await workbook.xlsx.writeFile(`${OUT}/ID-lijst QR keuring.xlsx`);
-    console.log(`${OUT}/ID-lijst QR keuring.xlsx`);
+    await workbook.xlsx.writeFile(`${OUT}/ID-lijst Keuringsbewijs.xlsx`);
+    console.log(`${OUT}/ID-lijst Keuringsbewijs.xlsx`);
 }
 
 // Draws a measurement line from (x1, y1) to (x2, y2) with end ticks and its label beside it.
@@ -230,14 +230,14 @@ async function writeExplanation(sheets) {
     const total = sheets.reduce((n, s) => n + s.codes.length, 0);
     const today = new Date().toLocaleDateString('nl-BE', { day: 'numeric', month: 'long', year: 'numeric' });
 
-    await writePdf(`${OUT}/Uitleg QR-stickers.pdf`, 'QR-keuringsstickers – uitleg', { size: 'A4', margin: 50 }, doc => {
+    await writePdf(`${OUT}/Uitleg stickers Keuringsbewijs.pdf`, 'Stickers Keuringsbewijs – uitleg', { size: 'A4', margin: 50 }, doc => {
         const heading = text => doc.moveDown(0.6).font('bold', 13).fillColor('black').text(text).moveDown(0.3);
         const paragraph = text => doc.font('regular', 10).fillColor('black').text(text, { lineGap: 2 }).moveDown(0.4);
         doc.addPage();
         const left = doc.page.margins.left;
         const width = doc.page.width - left - doc.page.margins.right;
 
-        doc.font('bold', 22).text('QR-keuringsstickers');
+        doc.font('bold', 22).text('Stickers Keuringsbewijs');
         doc.font('regular', 10).fillColor('#6b7280').text(`Uitleg voor Tony · Powerlams · ${today}`).moveDown(0.8);
         paragraph(`Er zijn ${total} stickers met een QR code. Wie de QR code scant met een gsm, krijgt meteen het keuringsverslag van dat toestel te zien.`);
 
@@ -292,7 +292,7 @@ async function writeExplanation(sheets) {
         paragraph('Kleef de stickers op een propere, droge en vlakke plek, waar je er met een gsm makkelijk bij kan.');
 
         heading('ID-lijst');
-        paragraph('Welk keuringsdocument hoort bij welke QR code. De volledige lijst, met alle stickers apart en de link in elke QR code, staat in "ID-lijst QR keuring.xlsx".');
+        paragraph('Welk keuringsdocument hoort bij welke QR code. De volledige lijst, met alle stickers apart en de link in elke QR code, staat in "ID-lijst Keuringsbewijs.xlsx".');
         const rows = sheets.flatMap(({ name, layout, codes }) => {
             const section = { section: `${name} · ${codes.length} ${codes.length === 1 ? 'sticker' : 'stickers'} · ${sizeLabel(layout.height, layout.width)}` };
             const same = codes.every(c => c.title === codes[0].title && c.documentTitle === codes[0].documentTitle);
@@ -308,7 +308,7 @@ async function writeExplanation(sheets) {
             { label: 'Keuringsdocument', width: width - 270 }
         ], rows);
     });
-    console.log(`${OUT}/Uitleg QR-stickers.pdf`);
+    console.log(`${OUT}/Uitleg stickers Keuringsbewijs.pdf`);
 }
 
 const entries = JSON.parse(readFileSync('documents.json', 'utf-8'));
