@@ -25,12 +25,15 @@ async function loadQRCodes() {
 }
 
 // Add QR codes for documents listed in documents.json (built by scripts/build-manifest.js).
-// Entries already saved in the API win, matched by id.
+// Entries already saved in the API win, matched by id. Saved manifest entries (the ones with a group)
+// that are no longer in the manifest were removed on purpose, so they are dropped here.
 async function mergeDocumentManifest() {
     try {
         const response = await fetch('/documents.json');
         if (!response.ok) return;
         const manifest = await response.json();
+        const manifestIds = new Set(manifest.map(entry => entry.id));
+        qrCodes = qrCodes.filter(qr => !qr.group || manifestIds.has(qr.id));
         const known = new Set(qrCodes.map(qr => qr.id));
         qrCodes.push(...manifest.filter(entry => !known.has(entry.id)));
     } catch (error) {
@@ -130,15 +133,15 @@ function createQRCard(qr) {
     const info = document.createElement('div');
     info.className = 'qr-info';
 
-    const idLabel = document.createElement('div');
-    idLabel.className = 'qr-id';
-    idLabel.textContent = `ID: ${qr.id}`;
+    const nameLabel = document.createElement('div');
+    nameLabel.className = 'qr-name';
+    nameLabel.textContent = qr.title || `ID: ${qr.id}`;
 
     const docLabel = document.createElement('div');
     docLabel.className = 'qr-document';
     docLabel.textContent = qr.documentUrl ? `Document: ${qr.documentUrl.substring(0, 30)}...` : 'No document linked';
 
-    info.appendChild(idLabel);
+    info.appendChild(nameLabel);
     info.appendChild(docLabel);
 
     // Actions
@@ -297,7 +300,8 @@ const STICKER_FORMATS = {
     stroomgroep: LARGE_STICKER,
     verwarming: LARGE_STICKER,
     lichtmast: LARGE_STICKER,
-    verdeelkast: SMALL_STICKER
+    verdeelkast: SMALL_STICKER,
+    reserve: LARGE_STICKER
 };
 const STICKER_TITLE = 'Keuringsbewijs';
 

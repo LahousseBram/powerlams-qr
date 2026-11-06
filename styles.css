@@ -261,13 +261,11 @@ h1 {
     width: 100%;
 }
 
-.qr-id {
+.qr-name {
     font-size: 15px;
     color: #a5b4fc;
     font-weight: 600;
     margin-bottom: 8px;
-    font-family: 'SF Mono', 'Monaco', 'Courier New', monospace;
-    letter-spacing: 0.02em;
 }
 
 .qr-document {

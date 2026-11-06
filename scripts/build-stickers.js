@@ -31,7 +31,11 @@ const GROUPS = [
     },
     {
         group: 'verdeelkast', name: 'Verdeelkasten en paddenstoelen', layout: SMALL,
-        where: 'Alle verdeelkasten en paddenstoelen staan in hetzelfde keuringsverslag (ET 386/2026/6/9/4). Het maakt dus niet uit welke sticker op welke kast komt. Er zijn 84 verdeelkasten en paddenstoelen: 1 sticker is reserve.'
+        where: 'Alle verdeelkasten en paddenstoelen staan in hetzelfde keuringsverslag (ET 386/2026/6/9/4). Daarom is er 1 QR code voor de hele stapel.'
+    },
+    {
+        group: 'reserve', name: 'Reserve', layout: LARGE,
+        where: 'Reservestickers zonder keuringsdocument. Hou ze bij voor later en schrijf in de ID-lijst op welk toestel elk nummer komt. Het document wordt daarna aan dat nummer gekoppeld: de sticker blijft gewoon hangen.'
     }
 ];
 
@@ -147,7 +151,7 @@ async function writeIdList(sheets) {
                 id: entry.id,
                 group: name,
                 title: entry.title,
-                document: entry.documentTitle || 'Nog te koppelen (keuringsattest volgt)',
+                document: entry.documentTitle || 'Nog te koppelen',
                 size: sizeLabel(layout.height, layout.width),
                 file,
                 url: { text: qrUrl(entry), hyperlink: qrUrl(entry) }
@@ -239,14 +243,14 @@ async function writeExplanation(sheets) {
 
         doc.font('bold', 22).text('Stickers Keuringsbewijs');
         doc.font('regular', 10).fillColor('#6b7280').text(`Uitleg voor Tony · Powerlams · ${today}`).moveDown(0.8);
-        paragraph(`Er zijn ${total} stickers met een QR code. Wie de QR code scant met een gsm, krijgt meteen het keuringsverslag van dat toestel te zien.`);
+        paragraph(`Er zijn ${total} verschillende stickers met een QR code. Wie de QR code scant met een gsm, krijgt meteen het keuringsverslag van dat toestel te zien.`);
 
         heading('Zo ga je te werk');
         [
             `Laat de ${sheets.length} stickerbestanden uit de tabel hieronder drukken. Elke pagina is 1 sticker, al op de juiste maat.`,
             'Witte sticker, zwarte tekst en zwarte QR code. Druk je zelf af: kies 100 % (werkelijke grootte), niet "aanpassen aan pagina".',
             'Kleef elke sticker op het juiste toestel: zie "Waar komt welke sticker?" verderop.',
-            'Scan elke sticker na het kleven met de camera van je gsm. Het keuringsverslag moet openen (behalve bij de verwarmingen: daar volgt het attest nog).'
+            'Scan elke sticker na het kleven met de camera van je gsm. Het keuringsverslag moet openen (behalve bij de verwarmingen en de reservestickers: daar is nog geen document gekoppeld).'
         ].forEach((step, i) => {
             const y = doc.y;
             doc.font('bold', 10).text(`${i + 1}.`, left, y, { lineBreak: false });
@@ -277,7 +281,7 @@ async function writeExplanation(sheets) {
         const used = stickerPreview(doc, large, left, y, scale);
         stickerPreview(doc, small, left + LARGE.width * MM * scale + 70, y, scale);
         doc.font('regular', 8.5).fillColor('#444444')
-            .text('Groot: stroomgroepen, verwarmingen en lichtmast', left, y + used, { lineBreak: false })
+            .text('Groot: stroomgroepen, verwarmingen, lichtmast en reserve', left, y + used, { lineBreak: false })
             .text('Klein: verdeelkasten en paddenstoelen', left + LARGE.width * MM * scale + 70, y + used, { lineBreak: false });
         doc.x = left;
         doc.y = y + used + 14;
@@ -300,7 +304,7 @@ async function writeExplanation(sheets) {
                 return [section, [`${codes[0].id} t/m ${codes.at(-1).id}`, codes[0].title, codes[0].documentTitle || '']];
             }
             return [section, ...codes.map(c => [c.id, c.title,
-                c.documentTitle || 'Attest volgt nog.\nGeplaatst op: ______________________________'])];
+                c.documentTitle || 'Nog geen document gekoppeld.\nGeplaatst op: ______________________________'])];
         });
         table(doc, [
             { label: 'QR-ID', width: 120 },

@@ -6,7 +6,7 @@
     "documentTitle": "Keuringsverslag elektrische installatie – Stroomgroep 30 kVA (SDMO) – 9 juni 2026",
     "documentUrl": "/documents/2026/20261007121426_001.pdf",
     "documentType": "application/pdf",
-    "createdAt": "2026-10-13T08:54:28.846Z"
+    "createdAt": "2026-11-06T14:51:15.265Z"
   },
   {
     "id": "QR-20261007121458_001",
@@ -15,7 +15,7 @@
     "documentTitle": "Keuringsverslag elektrische installatie – Stroomgroep 60 kVA (Europower 3147-17) – 9 juni 2026",
     "documentUrl": "/documents/2026/20261007121458_001.pdf",
     "documentType": "application/pdf",
-    "createdAt": "2026-10-13T08:54:40.598Z"
+    "createdAt": "2026-11-06T14:51:15.279Z"
   },
   {
     "id": "QR-20261007121536_001",
@@ -24,7 +24,7 @@
     "documentTitle": "Keuringsverslag elektrische installatie – Stroomgroep 60 kVA (SDMO 3479) – 9 juni 2026",
     "documentUrl": "/documents/2026/20261007121536_001.pdf",
     "documentType": "application/pdf",
-    "createdAt": "2026-10-13T08:54:46.261Z"
+    "createdAt": "2026-11-06T14:51:15.293Z"
   },
   {
     "id": "QR-20261007121621_001",
@@ -33,7 +33,7 @@
     "documentTitle": "Keuringsverslag elektrische installatie – Stroomgroep 100 kVA (Europower nr. 1) – 9 juni 2026",
     "documentUrl": "/documents/2026/20261007121621_001.pdf",
     "documentType": "application/pdf",
-    "createdAt": "2026-10-13T08:54:50.606Z"
+    "createdAt": "2026-11-06T14:51:15.308Z"
   },
   {
     "id": "QR-20261007121653_001",
@@ -42,7 +42,7 @@
     "documentTitle": "Keuringsverslag elektrische installatie – Stroomgroep 100 kVA (NENS nr. 2) – 9 juni 2026",
     "documentUrl": "/documents/2026/20261007121653_001.pdf",
     "documentType": "application/pdf",
-    "createdAt": "2026-10-13T08:54:58.596Z"
+    "createdAt": "2026-11-06T14:51:15.323Z"
   },
   {
     "id": "QR-20261007121723_001",
@@ -51,7 +51,7 @@
     "documentTitle": "Keuringsverslag elektrische installatie – Generator 100 kVA (AEM nr. 3, GE 12048) – 7 oktober 2025",
     "documentUrl": "/documents/2026/20261007121723_001.pdf",
     "documentType": "application/pdf",
-    "createdAt": "2026-10-13T08:55:03.190Z"
+    "createdAt": "2026-11-06T14:51:15.336Z"
   },
   {
     "id": "QR-20261007121751_001",
@@ -60,7 +60,7 @@
     "documentTitle": "Keuringsverslag elektrische installatie – Generator 100 kVA (AEM nr. 4, GE 12049) – 7 oktober 2025",
     "documentUrl": "/documents/2026/20261007121751_001.pdf",
     "documentType": "application/pdf",
-    "createdAt": "2026-10-13T08:55:07.295Z"
+    "createdAt": "2026-11-06T14:51:15.347Z"
   },
   {
     "id": "QR-20261007121822_001",
@@ -69,7 +69,7 @@
     "documentTitle": "Keuringsverslag elektrische installatie – Stroomgroep 125 kVA (nr. 1, roze) – 9 juni 2026",
     "documentUrl": "/documents/2026/20261007121822_001.pdf",
     "documentType": "application/pdf",
-    "createdAt": "2026-10-13T08:55:12.324Z"
+    "createdAt": "2026-11-06T14:51:15.361Z"
   },
   {
     "id": "QR-20261007121851_001",
@@ -78,7 +78,7 @@
     "documentTitle": "Periodiek keuringsverslag elektrische installatie – Generator 125 kVA (nr. 125-2, blauw) – 24 juni 2025",
     "documentUrl": "/documents/2026/20261007121851_001.pdf",
     "documentType": "application/pdf",
-    "createdAt": "2026-10-13T08:55:15.775Z"
+    "createdAt": "2026-11-06T14:51:15.371Z"
   },
   {
     "id": "QR-20261007121918_001",
@@ -87,7 +87,7 @@
     "documentTitle": "Keuringsverslag elektrische installatie – Stroomgroep 130 kVA (Europower) – 9 juni 2026",
     "documentUrl": "/documents/2026/20261007121918_001.pdf",
     "documentType": "application/pdf",
-    "createdAt": "2026-10-13T08:55:22.267Z"
+    "createdAt": "2026-11-06T14:51:15.385Z"
   },
   {
     "id": "QR-20261007122000_001",
@@ -96,7 +96,7 @@
     "documentTitle": "Keuringsverslag elektrische installatie – Stroomgroep 200 kVA – 9 juni 2026",
     "documentUrl": "/documents/2026/20261007122000_001.pdf",
     "documentType": "application/pdf",
-    "createdAt": "2026-10-13T08:55:26.699Z"
+    "createdAt": "2026-11-06T14:51:15.400Z"
   },
   {
     "id": "QR-VW-01",
@@ -177,771 +177,87 @@
     "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
     "documentUrl": "/documents/2026/20261017145527_001.pdf",
     "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
+    "createdAt": "2026-11-06T14:51:15.416Z"
   },
   {
     "id": "QR-VK-01",
-    "title": "Verdeelkast of paddenstoel",
+    "title": "Verdeelkasten en paddenstoelen",
     "group": "verdeelkast",
     "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
     "documentUrl": "/documents/2026/20261017145527_001.pdf",
     "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
+    "createdAt": "2026-11-06T14:51:15.416Z"
   },
   {
-    "id": "QR-VK-02",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-03",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-04",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-05",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-06",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-07",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-08",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-09",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-10",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-11",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-12",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-13",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-14",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-15",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-16",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-17",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-18",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-19",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-20",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-21",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-22",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-23",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-24",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-25",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-26",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-27",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-28",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-29",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-30",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-31",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-32",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-33",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-34",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-35",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-36",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-37",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-38",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-39",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-40",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-41",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-42",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
+    "id": "QR-RES-01",
+    "title": "Reserve 01",
+    "group": "reserve",
+    "documentTitle": null,
+    "documentUrl": null,
+    "documentType": null,
+    "createdAt": null
   },
   {
-    "id": "QR-VK-43",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-44",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-45",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-46",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-47",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-48",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-49",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-50",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-51",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-52",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-53",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-54",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-55",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-56",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-57",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-58",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-59",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-60",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-61",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-62",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-63",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-64",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-65",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-66",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-67",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-68",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-69",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-70",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-71",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-72",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-73",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-74",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-75",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-76",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-77",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-78",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
-  },
-  {
-    "id": "QR-VK-79",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
+    "id": "QR-RES-02",
+    "title": "Reserve 02",
+    "group": "reserve",
+    "documentTitle": null,
+    "documentUrl": null,
+    "documentType": null,
+    "createdAt": null
   },
   {
-    "id": "QR-VK-80",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
+    "id": "QR-RES-03",
+    "title": "Reserve 03",
+    "group": "reserve",
+    "documentTitle": null,
+    "documentUrl": null,
+    "documentType": null,
+    "createdAt": null
   },
   {
-    "id": "QR-VK-81",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
+    "id": "QR-RES-04",
+    "title": "Reserve 04",
+    "group": "reserve",
+    "documentTitle": null,
+    "documentUrl": null,
+    "documentType": null,
+    "createdAt": null
   },
   {
-    "id": "QR-VK-82",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
+    "id": "QR-RES-05",
+    "title": "Reserve 05",
+    "group": "reserve",
+    "documentTitle": null,
+    "documentUrl": null,
+    "documentType": null,
+    "createdAt": null
   },
   {
-    "id": "QR-VK-83",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
+    "id": "QR-RES-06",
+    "title": "Reserve 06",
+    "group": "reserve",
+    "documentTitle": null,
+    "documentUrl": null,
+    "documentType": null,
+    "createdAt": null
   },
   {
-    "id": "QR-VK-84",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
+    "id": "QR-RES-07",
+    "title": "Reserve 07",
+    "group": "reserve",
+    "documentTitle": null,
+    "documentUrl": null,
+    "documentType": null,
+    "createdAt": null
   },
   {
-    "id": "QR-VK-85",
-    "title": "Verdeelkast of paddenstoel",
-    "group": "verdeelkast",
-    "documentTitle": "Keuringsverslag elektrische installatie – Verdeelkasten, paddenstoelen en lichtmast met generator (ET 386/2026/6/9/4) – 9 juni 2026",
-    "documentUrl": "/documents/2026/20261017145527_001.pdf",
-    "documentType": "application/pdf",
-    "createdAt": "2026-10-26T20:13:09.347Z"
+    "id": "QR-RES-08",
+    "title": "Reserve 08",
+    "group": "reserve",
+    "documentTitle": null,
+    "documentUrl": null,
+    "documentType": null,
+    "createdAt": null
   }
 ]
