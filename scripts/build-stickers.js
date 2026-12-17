@@ -31,7 +31,7 @@ const GROUPS = [
     },
     {
         group: 'verdeelkast', name: 'Verdeelkasten en paddenstoelen', layout: SMALL,
-        where: 'Alle verdeelkasten en paddenstoelen staan in hetzelfde keuringsverslag (ET 386/2026/6/9/4). Daarom is er 1 QR code voor de hele stapel.'
+        where: 'Alle verdeelkasten en paddenstoelen staan in hetzelfde keuringsverslag (ET 386/2026/6/9/4). Het maakt dus niet uit welke sticker op welke kast komt.'
     },
     {
         group: 'reserve', name: 'Reserve', layout: LARGE,
@@ -299,9 +299,10 @@ async function writeExplanation(sheets) {
         paragraph('Welk keuringsdocument hoort bij welke QR code. De volledige lijst, met alle stickers apart en de link in elke QR code, staat in "ID-lijst Keuringsbewijs.xlsx".');
         const rows = sheets.flatMap(({ name, layout, codes }) => {
             const section = { section: `${name} · ${codes.length} ${codes.length === 1 ? 'sticker' : 'stickers'} · ${sizeLabel(layout.height, layout.width)}` };
-            const same = codes.every(c => c.title === codes[0].title && c.documentTitle === codes[0].documentTitle);
+            const device = c => c.title.replace(/ \d+$/, '');
+            const same = codes[0].documentTitle && codes.every(c => device(c) === device(codes[0]) && c.documentTitle === codes[0].documentTitle);
             if (codes.length > 1 && same) {
-                return [section, [`${codes[0].id} t/m ${codes.at(-1).id}`, codes[0].title, codes[0].documentTitle || '']];
+                return [section, [`${codes[0].id} t/m ${codes.at(-1).id}`, device(codes[0]), codes[0].documentTitle || '']];
             }
             return [section, ...codes.map(c => [c.id, c.title,
                 c.documentTitle || 'Nog geen document gekoppeld.\nGeplaatst op: ______________________________'])];
